@@ -3,6 +3,7 @@ permalink: /Sensors/BD79702/
 markdownhint: If you're reading the raw-text, you can find the included stuff from the _includes folder. Or, you can head to the pages in https://rohmsemiconductor.github.io/Linux-Kernel-Sensor-Drivers/
 sensorname: BD79702
 bd7970xnumch: 4
+bd797dacbits: 8
 compatible: rohm,bd79702
 devicetype: dac
 spifreq: 30000000
