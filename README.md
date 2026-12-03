@@ -24,6 +24,10 @@ and attempt to upstream the Linux drivers for our components.
 | [BD79701](Sensors/BD79701)           | Digital to Analog Converter | Fully upstream   |
 | [BD79702](Sensors/BD79702)           | Digital to Analog Converter | Fully upstream   |
 | [BD79703](Sensors/BD79703)           | Digital to Analog Converter | Fully upstream   |
+| [BD79710](Sensors/BD79710)           | Digital to Analog Converter | Being upstreamed |
+| [BD79711](Sensors/BD79711)           | Digital to Analog Converter | Being upstreamed |
+| [BD79712](Sensors/BD79712)           | Digital to Analog Converter | Being upstreamed |
+| [BD79713](Sensors/BD79713)           | Digital to Analog Converter | Being upstreamed |
 | [BM1390](Sensors/BM1390)             | Pressure sensor             | Fully upstream   |
 | [BU27034ANUC](Sensors/BU27034)       | Ambient Light Sensor        | Fully upstream   |
 | [KX022ACR-Z](Sensors/KX022A)         | Accelerometer               | Fully upstream   |
