@@ -102,5 +102,9 @@ DMA/SPI streamer application is developed using information from this [blog](htt
 
 ## Issue tracker / support
 
-While the RRADC is provided "as is, without a warranty", we welcome all improvement ideas and bug reports. Please see out [issue tracker](TBD) for known problems.
+While the RRADC is provided "as is, without a warranty", we welcome all improvement ideas and bug reports. Please, prefix the title of the issue with "rradc:".
+´´´
+rradc: it's hard to invent an example problem
+´´´
+Please see out [issue tracker](https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+rradc+in%3Atitle) for known problems.
 
