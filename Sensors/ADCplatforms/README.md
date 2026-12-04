@@ -74,7 +74,7 @@ Basic RPi4 connections are explained in [RPi4 documentation](https://www.raspber
 The ADC SPI pins need to be connected to the [RPi4 connector 8](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#pin-layout) pins as follows:
 
 |       Purpose        | Sensor |         RPi4            |
------------------------------------------------------------
+|---------------------------------------------------------|
 | SPI data ADC => RPi4 | SDO    | pin 21 (GPIO 9 / MISO ) |
 | SPI data RPi4 => ADC | SDI    | pin 19 (GPIO 10 / MOSI) |
 | SPI clock            | SCK    | pin 23 (GPIO 11 / SCLK) |
@@ -103,8 +103,8 @@ DMA/SPI streamer application is developed using information from this [blog](htt
 ## Issue tracker / support
 
 While the RRADC is provided "as is, without a warranty", we welcome all improvement ideas and bug reports. Please, prefix the title of the issue with "rradc:".
-´´´
+```
 rradc: it's hard to invent an example problem
-´´´
+```
 Please see out [issue tracker](https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+rradc+in%3Atitle) for known problems.
 
