@@ -96,9 +96,9 @@ Note, ensure your RPi4 power source can supply enough power for devices connecte
 ## Licenses
 
 The RRADC has components using different licenses:
-UI and ADC server are released using [MIT license](https://mit-license.org/). See additional [License information](https://github.com/RohmSemiconductor/adc-apt-package/tree/main/licenses) for used third party packages.
-DMA/SPI streamer application: [Apache 2 License](https://www.apache.org/licenses/LICENSE-2.0).
-DMA/SPI streamer application is developed using information from this [blog](https://iosoft.blog/2020/11/16/streaming-analog-data-raspberry-pi/).
+- UI and ADC server are released using [MIT license](https://mit-license.org/). See additional [License information](https://github.com/RohmSemiconductor/adc-apt-package/tree/main/licenses) for used third party packages.
+- DMA/SPI streamer application: [Apache 2 License](https://www.apache.org/licenses/LICENSE-2.0).
+- DMA/SPI streamer application is developed using information from this [blog](https://iosoft.blog/2020/11/16/streaming-analog-data-raspberry-pi/).
 
 ## Issue tracker / support
 
