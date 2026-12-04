@@ -31,9 +31,9 @@ Applications which require deterministic, high speed sampling of ADC data, can u
 
 #### Raspberry Pi OS
 
-Install Raspbian on RPi4 as explained [here](https://www.raspberrypi.com/software/operating-systems/). You can use the very handy [RPI imager](https://www.raspberrypi.com/software/). Please select the 32-bit version of the OS.
+Install Raspbian You can use the very handy [RPI imager](https://www.raspberrypi.com/software/). Please select the 32-bit version of the OS.
 
-TIP: You can avoid configuring the IP on the host machine by enabling the link local network on the RPi4. We used procedure described [here](https://rohmsemiconductor.github.io/Linux-Kernel-Sensor-Drivers/Sensors/ADCplatforms/rpi-link-local-setup/), when we first flashed the RPI OS on SD card. This allowed us to simply connect the to host PC and RPi4 using ethernet cable and then SSH to the target using ssh username@hostname.local to do the RRADC installation. Furthermoer, when the RRADC installation was completed, we were able to use the address 'hostname.local' in host PC browser. ["username and "hostname" were what we set to RPi4 during installation, when the RPI imager asked for them). This was enough to make things work. No further IP or DHCP configuration on host side was needed.
+TIP: You can avoid configuring the IP on the host machine by enabling the link local network on the RPi4. We used procedure described [here](https://rohmsemiconductor.github.io/Linux-Kernel-Sensor-Drivers/Sensors/ADCplatforms/rpi-link-local-setup/), when we first flashed the RPI OS on SD card. This allowed us to simply connect the to host PC and RPi4 using ethernet cable and then SSH to the target using ssh username@hostname.local to do the RRADC installation. Furthermoer, when the RRADC installation was completed, we were able to use the address 'hostname.local' in host PC browser. ("username and "hostname" were what we set to RPi4 during installation, when the RPI imager asked for them). This was enough to make things work. No further IP or DHCP configuration on host side was needed.
 
 #### RRADC
 
@@ -41,10 +41,10 @@ The RRADC can be installed using the standard apt package manager using followin
 
 1. Tell the package manager about ROHM RRADC apt repository
 
-You can download and execute [following script](https://raw.githubusercontent.com/RohmSemiconductor/adc-apt-package/main/setup-apt-repo.sh) for setting up the RRADC apt repository. Connect your RPi4 to the web and run following commands:
+You can use the below commands to download and execute installation script [setup-apt-repo.sh](https://raw.githubusercontent.com/RohmSemiconductor/adc-apt-package/main/setup-apt-repo.sh) for setting up the RRADC apt repository. Connect your RPi4 to the web and run following commands:
 
 ```
-wget wget -O setup-apt-repo.sh https://raw.githubusercontent.com/RohmSemiconductor/adc-apt-package/main/setup-apt-repo.sh
+wget -O setup-apt-repo.sh https://raw.githubusercontent.com/RohmSemiconductor/adc-apt-package/main/setup-apt-repo.sh
 sudo ./setup-apt-repo.sh
 ```
 
