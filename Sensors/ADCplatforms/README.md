@@ -10,7 +10,7 @@ Applications which require deterministic, high speed sampling of ADC data, can u
 ## Hardware requirements
 
 - RPi4.
-- Either a screen, kyboard and mouse connected to RPi4, or a PC
+- Either a screen, keyboard and mouse connected to RPi4, or a PC
 - Suitable sensor like BD79103 on a break-out board + wires for SPI
 
 ## Software requirements
