@@ -7,6 +7,7 @@ productpage: https://www.rohm.com/products/sensors-mems/ambient-light-sensor-ics
 sensorname: BU27034ANUC
 compatible: rohm,bu27034anuc
 dtsupply: vdd-supply = <&vdd>
+upstreamed: v6.12-rc1
 issuelink: https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+bu27034anuc%3A+in%3Atitle+
 ---
 
