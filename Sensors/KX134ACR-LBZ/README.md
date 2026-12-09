@@ -26,3 +26,4 @@ KX134ACR-LBZ is an industrial grade 3-axis accelerometer from ROHM. The sensor f
 
 {% include upstream_support.md %}
 
+{% include known_issues.md %}

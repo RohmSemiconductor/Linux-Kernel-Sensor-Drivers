@@ -69,3 +69,7 @@ Rest of the pins are exposed as GPOs via the Linux GPIO subsystem. Pins are conf
         };
     }
 ```
+
+{% include upstream_support.md %}
+
+{% include known_issues.md %}

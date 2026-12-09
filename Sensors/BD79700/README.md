@@ -28,3 +28,6 @@ The driver supports setting the output for each of the channels individually.
 
 {% include simple_spi_dt_example.md %}
 
+{% include upstream_support.md %}
+
+{% include known_issues.md %}

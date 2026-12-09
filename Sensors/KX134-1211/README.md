@@ -27,3 +27,4 @@ KX134-1211 is a 3-axis accelerometer from ROHM/Kionix&trade;. The KX134-1211 is 
 
 {% include upstream_support.md %}
 
+{% include known_issues.md %}

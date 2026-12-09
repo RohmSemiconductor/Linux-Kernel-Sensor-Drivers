@@ -12,6 +12,7 @@ datasheet: https://fscdn.rohm.com/en/products/databook/datasheet/ic/data_convert
 productpage: https://www.rohm.com/products/data-converter/d-a-converters/10bit-d-a/bd79710fvm-lb-product
 upstreamlink: https://web.git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/iio/dac/rohm-bd79703.c
 patchlink: https://lore.kernel.org/all/cover.1796049052.git.mazziesaccount@gmail.com/
+expectupstreamed: v7.6
 issuelink: https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+BD79703+in%3Atitle
 ---
 
@@ -26,3 +27,6 @@ The driver supports setting the output for each of the channels individually.
 
 {% include simple_spi_dt_example.md %}
 
+{% include upstream_support.md %}
+
+{% include known_issues.md %}

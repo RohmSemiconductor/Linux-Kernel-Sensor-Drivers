@@ -27,3 +27,7 @@ The driver supports reading the ADC channels via the Linux IIO subsystem.
 {% include quickstart_adc.md %}
 
 {% include simple_spi_dt_example.md %}
+
+{% include upstream_support.md %}
+
+{% include known_issues.md %}

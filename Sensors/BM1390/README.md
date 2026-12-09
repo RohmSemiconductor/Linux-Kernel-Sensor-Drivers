@@ -9,6 +9,7 @@ dtsupply: vdd-supply = <&vdd>
 dtintparent: <&gpio1>
 dtints: <29 IRQ_TYPE_LEVEL_LOW>
 upstreamed: v6.7
+issuelink: https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+BM1390+in%3Atitle
 ---
 
 # ROHM BM1390 Pressure + temperature sensor
@@ -27,3 +28,5 @@ configured to be "weak", "middle" or "strong" filtering.
 {% include simple_i2c_dt_example.md %}
 
 {% include upstream_support.md %}
+
+{% include known_issues.md %}

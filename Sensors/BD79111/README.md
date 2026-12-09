@@ -62,3 +62,7 @@ The driver supports reading the ADC channels via the Linux IIO subsystem. SPI MO
         };
     }
 ```
+
+{% include upstream_support.md %}
+
+{% include known_issues.md %}
