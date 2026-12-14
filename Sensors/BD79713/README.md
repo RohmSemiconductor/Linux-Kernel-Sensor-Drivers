@@ -11,7 +11,7 @@ dtsupply: [vcc, vfs]
 datasheet: https://fscdn.rohm.com/en/products/databook/datasheet/ic/data_converter/dac/bd7971xfv-lb-e.pdf
 productpage: https://www.rohm.com/products/data-converter/d-a-converters/10bit-d-a/bd79713fv-lb-product
 upstreamlink: https://web.git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/iio/dac/rohm-bd79703.c
-patchlink: https://lore.kernel.org/all/cover.1796049052.git.mazziesaccount@gmail.com/
+patchlink: https://lore.kernel.org/all/cover.1796797097.git.mazziesaccount@gmail.com/
 expectupstreamed: v7.6
 issuelink: https://github.com/RohmSemiconductor/Linux-Kernel-Sensor-Drivers/issues?q=is%3Aissue+repo%3ALinux-Kernel-Sensor-Drivers+BD79703+in%3Atitle
 ---
